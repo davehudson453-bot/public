@@ -1,0 +1,532 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  color: #172033;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  background: #ffffff;
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #123b72;
+}
+
+.brand img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  font-weight: 600;
+  color: #34445c;
+}
+
+.nav-links a:hover {
+  color: #087e8b;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 7px;
+  padding: 12px 19px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.btn-primary {
+  background: #087e8b;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #066773;
+}
+
+.btn-outline {
+  background: white;
+  color: #123b72;
+  border: 1px solid #123b72;
+}
+
+.hero {
+  background: linear-gradient(120deg, #123b72, #087e8b);
+  color: white;
+  padding: 75px 6%;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 18px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: #e6f4f5;
+}
+
+.search-box {
+  display: flex;
+  max-width: 720px;
+  margin: 0 auto;
+  background: white;
+  padding: 7px;
+  border-radius: 9px;
+  gap: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 12px;
+  color: #172033;
+}
+
+.section {
+  padding: 55px 6%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.section-heading h2 {
+  font-size: 27px;
+  color: #123b72;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.category-card {
+  background: white;
+  padding: 25px 12px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+  font-weight: 700;
+  color: #34445c;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  color: #087e8b;
+}
+
+.category-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.listings {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.listing-card {
+  background: white;
+  border-radius: 11px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.listing-image {
+  height: 190px;
+  background: #e3eaf1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+}
+
+.listing-details {
+  padding: 17px;
+}
+
+.listing-details h3 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.price {
+  font-size: 20px;
+  color: #087e8b;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.location {
+  color: #788397;
+  font-size: 14px;
+}
+
+.sell-banner {
+  background: #e3f3f4;
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.sell-banner h2 {
+  color: #123b72;
+  margin-bottom: 10px;
+}
+
+.sell-banner p {
+  color: #53647b;
+  line-height: 1.6;
+}
+
+.footer {
+  background: #102d50;
+  color: white;
+  padding: 40px 6%;
+  text-align: center;
+}
+
+.footer p {
+  color: #d3deeb;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .categories {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .listings {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 12px 4%;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand img {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nav-actions .btn {
+    padding: 9px 11px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 55px 5%;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box .btn {
+    width: 100%;
+  }
+
+  .section {
+    padding: 38px 5%;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .listings {
+    grid-template-columns: 1fr;
+  }
+
+  .listing-image {
+    height: 210px;
+  }
+
+  .sell-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 27px;
+  }
+}
+
+
+/* OMARKET LOGIN AND REGISTRATION DESIGN */
+
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #123b72, #087e8b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 18px;
+}
+
+.auth-card {
+  background: skyblue;
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.auth-card h1 {
+  color: #123b72;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.auth-card > p {
+  color: #788397;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.auth-card label {
+  color: #34445c;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce3ec;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  background:  black;
+}
+
+.auth-card input:focus {
+  border-color: #087e8b;
+  box-shadow: 0 0 0 3px rgba(8, 126, 139, 0.12);
+}
+
+.auth-submit {
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 8px;
+  background: #087e8b;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-submit:hover {
+  background: #066773;
+}
+
+.auth-card .auth-switch {
+  margin: 24px 0 15px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  border: none;
+  background: none;
+  color: #087e8b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-switch button:hover {
+  text-decoration: underline;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #123b72;
+  font-weight: 700;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.back-button:hover {
+  color: #087e8b;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 32px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 26px;
+  }
+}
+
+.auth-logo {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.password-field input {
+  width: 100%;
+  padding-right: 75px;
+}
+
+.password-field button {
+  position: absolute;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #087e8b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.password-field button:hover {
+  color: #123b72;
+}
+
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #087e8b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.password-toggle:hover {
+  color: #123b72;
+  transform: translateY(-50%) scale(1.12);
+}
+
+
+.forgot-password-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+  margin-bottom: 12px;
+}
+
+.forgot-password-link button {
+  border: none;
+  background: transparent;
+  color: #087e8b;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.forgot-password-link button:hover {
+  color: #123b72;
+  text-decoration: underline;
+}
